@@ -4,7 +4,6 @@ Interaktives Tableau-Dashboard zur Analyse von Flugverspätungen, Annullierungen
 
 🔗 **[Interaktives Dashboard auf Tableau Public ansehen](https://public.tableau.com/app/profile/anastasiia.dubovyk/viz/ProjectDubovyk/FlightAnalytics)**
 
-![Flight Analytics Dashboard Preview](./flight_analytics_dashboard.png)
 
 ---
 
